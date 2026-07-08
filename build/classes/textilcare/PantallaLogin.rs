@@ -1,0 +1,2 @@
+textilcare.LogoCircular
+textilcare.PantallaLogin
