@@ -13,7 +13,7 @@ public class RegistrarUsuarioView extends JFrame {
     private JTextField txtExtra;
     private JButton    btnGuardar;
     private JButton    btnCancelar;
-
+// prueba
     public RegistrarUsuarioView(String rol, AdministradorC adminControlador) {
         setTitle("Registrar " + rol);
         setSize(500, 580);
